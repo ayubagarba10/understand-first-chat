@@ -1,0 +1,5 @@
+{
+  "name": "Understand-First Chat",
+  "description": "A quiz-gated learning tutor that ensures deep understanding before allowing chat to continue. Featuring spaced repetition and gamified progress tracking.",
+  "requestFramePermissions": []
+}
