@@ -13,3 +13,7 @@ Commit and push to the `main` branch. Vercel builds and publishes it automatical
 1. `npm install`
 2. Put the keys listed in `ENV_SETUP_GUIDE.md` in `.env.local` (never commit this file).
 3. `npm run dev`
+
+## Commit email
+
+Commits must use the email of the GitHub account connected to Vercel, or Vercel blocks the publish.
